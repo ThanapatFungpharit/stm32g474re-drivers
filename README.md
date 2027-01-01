@@ -110,7 +110,3 @@ Every public function is also documented in its header.
 - 86 host unit tests pass under AddressSanitizer and UndefinedBehaviorSanitizer.
 - The code has **not yet been run on hardware** in this revision; follow
   [docs/hardware-validation.md](docs/hardware-validation.md) to verify a board.
-
-## License
-
-No license has been specified by the repository owner yet.
